@@ -15,38 +15,43 @@
             </div>
             <h1 class="text-4xl">Portifólio</h1>
         </div>
-        <div class="size-8">
+        <div class="hidden lg:flex lg:flex-row items-center gap-8">
+            <a class="text-2xl hover:text-main transition duration-200" href="#">Início</a>
+            <a class="text-2xl hover:text-main transition duration-200" href="#">Projetos</a>
+            <button class="text-2xl font-semibold bg-main text-white px-4 py-2 rounded-2xl hover:bg-teal-600 transition duration-200">Fale conosco</button>
+        </div>
+        <div class="size-8 lg:hidden">
             <img src="./img/icon_hamburguer.png" alt="Seleção do menu">
         </div>
     </header>
 
     <!-- HERO -->
-    <section class="text-black px-6 py-16 bg-white">
-        <div class="max-w-[400px] max-h-[400px]">
+    <section class="flex flex-col min-h-screen lg:flex-row-reverse items-center text-black px-6 py-16 bg-white lg:px-30">
+        <div class="lg:w-1/2 max-w-[400px] max-h-[400px] lg:max-w-[700px] lg:max-h-[700px]">
             <img src="./img/perfil_christian.png" alt="Foto de perfil Christian, treinee da byron.solutions">
         </div>
-        <div class="flex flex-col gap-12">
-            <div class="flex flex-col gap-8 text-center items-center">
+        <div class="flex flex-col gap-12 lg:w-1/2 lg:max-w-[560px]">
+            <div class="flex flex-col gap-8 text-center items-center lg:text-start lg:items-start">
                 <div class="flex flex-col gap-8">
                     <h2 class="text-5xl">Conheça o <span class="text-secundary">Christian</span></h2>
                     <div class="flex flex-col gap-4">
                         <h3 class="text-2xl">Treinee da <span class="text-secundary">byron.solutions</span>!</h3>
-                        <p class="text-base">Prazer, me chamo Christian! Atualmente estou cursando Sistemas de Informação na Universidade Federal de Itajubá(UNIFEI), faço estágio na Support Informática Ltda. como desenvolvedor fullstack e estou realizando o processo Treinee da Empresa Júnior byron.solutions.</p>
+                        <p class="text-base lg:max-w-3/4">Prazer, me chamo Christian! Atualmente estou cursando Sistemas de Informação na Universidade Federal de Itajubá(UNIFEI), faço estágio na Support Informática Ltda. como desenvolvedor fullstack e estou realizando o processo Treinee da Empresa Júnior byron.solutions.</p>
                     </div>
                 </div>
                 <button class="text-2xl font-semibold bg-main text-white px-4 py-2 rounded-2xl hover:bg-teal-600 transition duration-200">SAIBA MAIS</button>
             </div>
-            <div class="flex flex-row justify-between items-center">
+            <div class="flex flex-row justify-between items-center lg:justify-start lg:gap-8">
                 <p class="text-2xl">Nos contate!</p>
                 <div class="flex flex-row gap-6">
                     <div class="size-12">
-                        <a href="https://www.instagram.com/christian_ferreira_toledo/"><img src="./img/icon_instagram.png" alt="Logo do Instagram"></a>
+                        <a href="https://www.instagram.com/christian_ferreira_toledo/" target="_blank"><img src="./img/icon_instagram.png" alt="Logo do Instagram"></a>
                     </div>
                     <div class="size-12">
-                        <a href="www.linkedin.com/in/christian-ferreira-toledo"><img src="./img/icon_linkedin.png" alt="Logo do LinkeIn"></a>
+                        <a href="www.linkedin.com/in/christian-ferreira-toledo" target="_blank"><img src="./img/icon_linkedin.png" alt="Logo do LinkeIn"></a>
                     </div>
                     <div class="size-12">
-                        <a href="https://wa.me/5535997658268"><img src="./img/icon_whatsapp.png" alt="Logo do Whatsapp"></a>
+                        <a href="https://wa.me/5535997658268" target="_blank"><img src="./img/icon_whatsapp.png" alt="Logo do Whatsapp"></a>
                     </div>
                 </div>
             </div>
@@ -54,7 +59,7 @@
     </section>
 
     <!-- ULTIMOS PROJETOS -->
-     <section class="bg-secundary px-6 py-16 text-black flex flex-col gap-8 items-center">
+    <section class="bg-secundary px-6 py-16 text-black flex flex-col gap-8 items-center">
         <h2 class="text-white font-extrabold text-2xl">ÚLTIMOS PROJETOS</h2>
         <div class="grid grid-flow-row grid-cols-1 gap-12">
 
@@ -130,7 +135,7 @@
     <!-- FOOTER -->
     <footer class="bg-black text-white flex flex-col p-8 gap-16">
         <div class="flex flex-col items-center gap-16">
-            <div class="flex flex-col items-center gap-3">
+            <div class="flex flex-col items-center gap-3 text-center">
                 <div class="flex size-20 items-center">
                     <img src="./img/icon_logo.png" alt="Logo do site">
                 </div>
